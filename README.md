@@ -35,3 +35,7 @@ The attached `jil-logo-pack(1).zip` is installed in `public/logo/`. The transpar
 Each home card now opens a detailed property page under `/homes/[slug]`. The pages include verified brief-based location and home facts, amenities, guest capacity, sample availability guidance, SEO metadata, structured accommodation data and a direct booking request panel.
 
 The booking panel validates check-in and check-out dates, requires guest and contact details, stores the request in browser `localStorage` under `jil-demo-booking-requests`, and opens WhatsApp with a prefilled request. Availability windows and booking submission are demo-only until a real availability calendar, payment provider and booking database are connected.
+
+## Two-path booking flow
+
+Property pages now offer two separate actions. **Submit booking request** sends the selected property, dates, guest count and contact details to `POST /api/booking-requests`, where the demo backend validates the request and returns a request ID. **Enquire on WhatsApp** opens a separate prepared message containing the current home name, location, rate, availability guidance and the guest’s entered details. The API route is a demo in-memory handler and should be replaced with durable storage, calendar availability and payment integration before launch.
