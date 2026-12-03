@@ -25,3 +25,7 @@ npm run dev
 - The dashboard includes mobile-friendly tabs for Overview, Homes, Enquiries and Bookings, plus demo add/edit/delete actions and search filters.
 - Authentication is a browser-only demo using `localStorage` (`jil-demo-auth`). CRUD changes live only in React state for the current browser session and are not persisted to a database.
 - Before launch, replace the demo login and state handlers with real authentication, authorization, a database, enquiry delivery and booking availability logic.
+
+## Logo pack v2
+
+The attached `jil-logo-pack(1).zip` is installed in `public/logo/`. The transparent `jil-logo-modern-standard.png` is the only active logo used across the header, footer, login screen, favicon and social preview artwork. Other supplied logo files remain archived in `public/logo/` but are not referenced by the application. The archive README is retained alongside the assets as the source usage guidance.
