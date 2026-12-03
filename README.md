@@ -29,3 +29,9 @@ npm run dev
 ## Logo pack v2
 
 The attached `jil-logo-pack(1).zip` is installed in `public/logo/`. The transparent `jil-logo-modern-standard.png` is the only active logo used across the header, footer, login screen, favicon and social preview artwork. Other supplied logo files remain archived in `public/logo/` but are not referenced by the application. The archive README is retained alongside the assets as the source usage guidance.
+
+## Property pages and demo booking flow
+
+Each home card now opens a detailed property page under `/homes/[slug]`. The pages include verified brief-based location and home facts, amenities, guest capacity, sample availability guidance, SEO metadata, structured accommodation data and a direct booking request panel.
+
+The booking panel validates check-in and check-out dates, requires guest and contact details, stores the request in browser `localStorage` under `jil-demo-booking-requests`, and opens WhatsApp with a prefilled request. Availability windows and booking submission are demo-only until a real availability calendar, payment provider and booking database are connected.
