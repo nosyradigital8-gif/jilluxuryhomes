@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="JIL monogram">
+  <title>JIL</title>
+  <rect width="200" height="200" rx="24" fill="#0B3D2E"/>
+  <path d="M35 78 L100 42 L165 78" fill="none" stroke="#C9A227" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="100" y="145" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="72" font-weight="600" fill="#FAF6EF" letter-spacing="4">JIL</text>
+</svg>

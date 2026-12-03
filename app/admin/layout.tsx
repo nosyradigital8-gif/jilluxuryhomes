@@ -1,0 +1,3 @@
+import type { Metadata } from 'next';
+export const metadata: Metadata = { title: 'Demo Admin | JIL Luxury Homes', description: 'Demo-only host dashboard for JIL Luxury Homes.', alternates: { canonical: '/admin' }, openGraph: { title: 'Demo Admin | JIL Luxury Homes', description: 'Demo-only host dashboard for JIL Luxury Homes.', url: '/admin', type: 'website', images: ['/opengraph-image'] }, twitter: { card: 'summary_large_image', title: 'Demo Admin | JIL Luxury Homes', description: 'Demo-only host dashboard for JIL Luxury Homes.', images: ['/opengraph-image'] } };
+export default function AdminLayout({ children }: Readonly<{ children: React.ReactNode }>) { return children; }
